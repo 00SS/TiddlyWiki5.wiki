@@ -1,1 +1,11 @@
 Welcome to the TiddlyWiki5 wiki!
+
+This Wiki is for contributors to Code and Documentation to TiddlyWiki5.
+
+Area covered include:
+
+Make an account on GitHub
+Fork the project
+
+Find the tiddler you want to change.
+How to make the changes
